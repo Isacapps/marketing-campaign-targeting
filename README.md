@@ -43,6 +43,7 @@ A Self-Organizing Map (SOM) places similar customers close together; its cells a
 ## Files
 
 - `marketing_campaign_targeting.ipynb`: full analysis
+- `presentation.pdf`: project slides, updated with the corrected results; some of their charts are not in the notebook but use the same data and models
 - `requirements.txt`: Python packages
 
 **Data:** [Marketing Campaign](https://www.kaggle.com/datasets/rodsaldanha/arketing-campaign) on Kaggle (O. Parr-Rud, SAS Institute, 2014). Not included, because the page states no licence: download it and save it as `data/marketing_campaign.csv`.
